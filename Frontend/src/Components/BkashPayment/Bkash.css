@@ -1,0 +1,121 @@
+.bkash-container {
+  height: 97vh;
+  background: #8e8e8e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bkash-card {
+  width: 480px;
+  height: 530px;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.bkash-header {
+  padding: 0px;
+  
+}
+
+.h4-p p {
+  margin-top: -20px;
+}
+
+.bkash-header img {
+  height: 55px;
+  width: 100%;
+  box-shadow: 1px 1px 5px rgb(109, 109, 109);
+}
+
+.bkash-shop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+}
+
+.shop-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.shop-left h4 {
+  margin-left: -125px;
+}
+
+.cart-icon {
+  font-size: 25px;
+}
+
+.bkash-body {
+  background: #e2136e;
+  padding: 25px;
+  color: white;
+  height: 150px;
+}
+
+.bkash-body input {
+  width: 100%;
+  margin-left: -10px;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  outline: none;
+}
+
+.bkash-body small {
+  margin-top: 30px;
+
+}
+
+.bkash-body span {
+  text-decoration: underline;
+}
+
+.bkash-footer {
+  display: flex;
+  gap: 15px;
+  padding: 15px;
+  justify-content: center;
+}
+
+.cancel {
+  width: 45%;
+  padding: 10px;
+  border: 1px solid gray;
+  background: transparent;
+  border-radius: 5px;
+}
+
+.cancel:hover {
+  background: #e2136e;
+  color: white;
+  border: 1px solid #e2136e;
+}
+
+.confirm {
+  width: 45%;
+  padding: 10px;
+  background: #e2136e;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.confirm:hover {
+  background-color: transparent;
+   border: 1px solid gray;
+  color: black;
+}
+
+.bkash-copy {
+  font-size: 12px;
+  color: gray;
+  margin-bottom: 10px;
+}
+

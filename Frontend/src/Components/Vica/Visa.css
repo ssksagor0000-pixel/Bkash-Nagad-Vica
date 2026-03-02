@@ -1,0 +1,72 @@
+.card-container {
+  height: 97vh;
+  background: #0d021f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.visa-card {
+  width: 340px;
+  height: 190px;
+  border-radius: 15px;
+  padding: 20px;
+  color: white;
+  background: linear-gradient(135deg, #8f8c9f,  #220e92, #a14d4d);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chip {
+  width: 45px;
+  height: 35px;
+  background: gold;
+  border-radius: 5px;
+}
+
+.chip img {
+  width: 55px;
+  height: 40px;
+}
+
+.visa {
+  font-weight: bold;
+}
+
+.card-number {
+  letter-spacing: 3px;
+  font-size: 20px;
+  margin-top: 30px;
+   margin-left: 5px;
+}
+
+.card-bottom {
+  display: flex;
+  justify-content: space-between;
+  margin-top: -30px;
+ 
+}
+
+.label {
+  display: flex;
+  flex-direction: column;
+  
+}
+
+.label p {
+  margin-top: 60px;
+}
+
+.label h4 {
+   margin-top: -15px;
+   font-weight: 700;
+   font-size: 20px;
+}
